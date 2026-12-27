@@ -46,6 +46,14 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+  --color-lq-bg: oklch(0.17 0.02 250);
+  --color-lq-surface: oklch(0.23 0.025 250);
+  --color-lq-raised: oklch(0.29 0.03 250);
+  --color-lq-line: oklch(1 0 0 / 9%);
+  --color-lq-ink: oklch(0.95 0.01 230);
+  --color-lq-muted: oklch(0.7 0.02 240);
+  --color-lq-accent: oklch(0.78 0.13 190);
+  --color-lq-warm: oklch(0.8 0.15 70);
 }
 
 :root {
@@ -127,4 +135,7 @@
   html {
     @apply font-sans;
   }
+}
+@utility lq-icon-btn {
+  @apply inline-flex size-10 shrink-0 items-center justify-center rounded-full text-lq-ink transition-colors hover:bg-lq-surface;
 }
